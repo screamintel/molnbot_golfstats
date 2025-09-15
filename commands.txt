@@ -1,0 +1,8 @@
+!score -1     # add -1 to current score
+!setscore -5  # set absolute score
+!hole 12
+!par 3
+!name MOLNET
+!status FOR BIRDIE
+!ticker Some scrolling info...
+!reset

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golf Overlay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+  <!-- Served from /public at root -->
+  <link rel="stylesheet" href="/overlay.css" />
+  <script src="/socket.io/socket.io.js"></script>
+  <script defer src="/overlay.js"></script>
+</head>
+<body>
+  <div id="root">
+    <div class="card" id="hud">
+      <div class="row">
+        <div class="holebox">
+          <div class="label">HOLE</div>
+          <div class="value" id="hole">12</div>
+        </div>
+        <div class="namebox">
+          <div class="player" id="player">RYDER</div>
+          <div class="sub">
+            <span class="par" id="par">PAR 3</span>
+            <span class="dot">•</span>
+            <span class="status" id="status">FOR BIRDIE</span>
+          </div>
+        </div>
+        <div class="score" id="score">
